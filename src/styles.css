@@ -1,0 +1,112 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.875rem;
+
+  /* Dark theme — FitProtein Coach */
+  --background: oklch(0.16 0.01 250);
+  --foreground: oklch(0.97 0.01 250);
+
+  --card: oklch(0.21 0.012 250);
+  --card-foreground: oklch(0.97 0.01 250);
+
+  --popover: oklch(0.21 0.012 250);
+  --popover-foreground: oklch(0.97 0.01 250);
+
+  /* Electric Green */
+  --primary: oklch(0.86 0.22 152);
+  --primary-foreground: oklch(0.16 0.02 160);
+
+  --secondary: oklch(0.27 0.015 250);
+  --secondary-foreground: oklch(0.97 0.01 250);
+
+  --muted: oklch(0.25 0.012 250);
+  --muted-foreground: oklch(0.68 0.02 250);
+
+  /* Orange accent for alerts */
+  --accent: oklch(0.72 0.19 45);
+  --accent-foreground: oklch(0.16 0.02 250);
+
+  --destructive: oklch(0.65 0.24 25);
+  --destructive-foreground: oklch(0.97 0.01 250);
+
+  --success: oklch(0.86 0.22 152);
+  --warning: oklch(0.82 0.17 80);
+
+  --border: oklch(0.3 0.012 250);
+  --input: oklch(0.27 0.012 250);
+  --ring: oklch(0.86 0.22 152);
+
+  --gradient-primary: linear-gradient(135deg, oklch(0.86 0.22 152), oklch(0.78 0.20 165));
+  --gradient-card: linear-gradient(180deg, oklch(0.22 0.013 250), oklch(0.19 0.011 250));
+  --shadow-glow: 0 0 40px -8px oklch(0.86 0.22 152 / 0.45);
+  --shadow-card: 0 4px 24px -8px oklch(0.05 0 0 / 0.5);
+}
+
+.dark {
+  --background: oklch(0.16 0.01 250);
+  --foreground: oklch(0.97 0.01 250);
+  --card: oklch(0.21 0.012 250);
+  --card-foreground: oklch(0.97 0.01 250);
+  --popover: oklch(0.21 0.012 250);
+  --popover-foreground: oklch(0.97 0.01 250);
+  --primary: oklch(0.86 0.22 152);
+  --primary-foreground: oklch(0.16 0.02 160);
+  --secondary: oklch(0.27 0.015 250);
+  --secondary-foreground: oklch(0.97 0.01 250);
+  --muted: oklch(0.25 0.012 250);
+  --muted-foreground: oklch(0.68 0.02 250);
+  --accent: oklch(0.72 0.19 45);
+  --accent-foreground: oklch(0.16 0.02 250);
+  --destructive: oklch(0.65 0.24 25);
+  --destructive-foreground: oklch(0.97 0.01 250);
+  --border: oklch(0.3 0.012 250);
+  --input: oklch(0.27 0.012 250);
+  --ring: oklch(0.86 0.22 152);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { font-family: var(--font-body); background: var(--color-background); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
+}

@@ -1,0 +1,22 @@
+project_id = "ftgmtidhlnuqpzacryck"
+
+[functions.generate-meal-plan]
+verify_jwt = false
+
+[functions.recipe-search]
+verify_jwt = false
+
+[functions.workout-nutrition]
+verify_jwt = false
+
+[functions.supplement-guide]
+verify_jwt = false
+
+[functions.weekly-plan]
+verify_jwt = false
+
+[functions.progress-insights]
+verify_jwt = false
+
+[functions.coach-chat]
+verify_jwt = false
