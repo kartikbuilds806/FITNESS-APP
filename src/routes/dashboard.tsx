@@ -4,7 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { toast } from "sonner";
-import { Loader2, RefreshCw, LogOut, Flame, Clock, IndianRupee, Sparkles, Check } from "lucide-react";
+import { Loader2, RefreshCw, LogOut, User, Flame, Clock, IndianRupee, Sparkles, Check } from "lucide-react";
 import { ProteinRing } from "@/components/ProteinRing";
 import { BottomNav } from "@/components/BottomNav";
 import { CoachChat } from "@/components/CoachChat";
@@ -157,9 +157,14 @@ function Dashboard() {
             <p className="text-xs text-muted-foreground">FitProtein Coach</p>
             <h1 className="text-lg font-bold">Hi, {profile.full_name?.split(" ")[0] || "there"} 👋</h1>
           </div>
-          <Button variant="ghost" size="sm" onClick={signOut} className="text-muted-foreground">
-            <LogOut className="h-4 w-4" />
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button variant="ghost" size="sm" onClick={() => navigate({ to: "/profile" })} className="text-muted-foreground">
+              <User className="h-4 w-4" />
+            </Button>
+            <Button variant="ghost" size="sm" onClick={signOut} className="text-muted-foreground">
+              <LogOut className="h-4 w-4" />
+            </Button>
+          </div>
         </div>
       </header>
 
